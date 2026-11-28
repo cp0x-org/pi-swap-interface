@@ -4,16 +4,49 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#16161f" />
-    <meta name="description" content="cp0x Swap — swap and bridge between any chains. Open source, no backend, no restrictions." />
-    <title>cp0x Swap</title>
+    <meta name="description" content="Compare swap and bridge routes from multiple venues in the open-source cp0x Swap interface. Review the selected route and sign with your own wallet." />
+    <title>cp0x Swap and Bridge Interface</title>
     <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preload" href="/fonts/Cp0xGrotesk-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/Cp0xGrotesk-SemiBold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="canonical" href="https://swap.cp0x.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://swap.cp0x.com/" />
+    <meta property="og:title" content="cp0x Swap and Bridge Interface" />
+    <meta property="og:description" content="Compare swap and bridge routes from multiple venues in the open-source cp0x Swap interface. Review the selected route and sign with your own wallet." />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "cp0x Swap and Bridge Interface",
+        "url": "https://swap.cp0x.com/",
+        "description": "Compare swap and bridge routes from multiple venues in the open-source cp0x Swap interface. Review the selected route and sign with your own wallet.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "cp0x",
+          "url": "https://cp0x.com"
+        },
+        "sameAs": [
+          "https://github.com/cp0x-org/pi-swap-interface"
+        ]
+      }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main style="max-width:720px;margin:40px auto;padding:0 16px;font-family:system-ui,sans-serif;line-height:1.5">
+        <h1>cp0x Swap and Bridge Interface</h1>
+        <p>cp0x Swap is an open-source interface for swapping and bridging between chains, run by cp0x. It uses Any Wallet Kit to compare routes from multiple venues. Your own wallet signs and cp0x never holds user funds. The interface loads no analytics or tracking scripts.</p>
+        <ul>
+          <li>Compare quotes for same-chain swaps and cross-chain routes.</li>
+          <li>Review the route before your wallet is asked to sign.</li>
+          <li>Use a deposit-address route where one is available.</li>
+        </ul>
+        <p>View the <a href="https://github.com/cp0x-org/pi-swap-interface">source code on GitHub</a> and learn about <a href="https://cp0x.com">cp0x</a>.</p>
+      </main>
+    </div>
     <script type="module" src="./src/main.tsx"></script>
   </body>
 </html>
